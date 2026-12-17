@@ -224,7 +224,7 @@ Thus, the program was implemented and executed successfully, and the required ou
    
    If true → Print "Digit" → Go to Step 8.
    
-   If false → Go to Step 5.
+   If false → Go to Step 5. 
    
 ### Step 5:    
    Check if ch is an alphabet letter ('A' - 'Z' or 'a' – 'z').
