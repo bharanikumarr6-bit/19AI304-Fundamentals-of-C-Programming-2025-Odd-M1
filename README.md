@@ -264,7 +264,7 @@ int main() {
 }
 # Output:
 
-<img width="1527" height="702" alt="image" src="https://github.com/user-attachments/assets/1d7c9523-52ec-4013-8fe4-0a4a1e0d6572" />
+<img width="1517" height="676" alt="image" src="https://github.com/user-attachments/assets/810d2247-9193-42ef-b738-7032034ca9f6" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
